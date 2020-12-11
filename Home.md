@@ -1,1 +1,1 @@
-Welcome to the zygameui wiki!
+请访问：http://static.zygameui.cn/games/doc/index.html
